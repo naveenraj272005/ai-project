@@ -1,0 +1,6 @@
+diffusers
+safetensors
+accelerate
+transformers
+torch
+streamlit
